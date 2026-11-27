@@ -1,3 +1,6 @@
+# **Archived**
+# See https://mizukos.itch.io/usbip
+
 # USBIP-WindowsClient
 <img width="256" height="256" alt="usbip" src="https://github.com/user-attachments/assets/3d66d928-e987-4ec4-a350-59341a83051b" />
 
